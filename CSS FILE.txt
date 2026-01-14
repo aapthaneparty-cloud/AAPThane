@@ -1,0 +1,40 @@
+.contact-section {
+    padding: 60px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+    text-align: left;
+}
+
+.contact-info, .map-box {
+    flex: 1;
+    min-width: 300px;
+}
+
+.social-links {
+    margin-top: 20px;
+}
+
+.social-icon {
+    display: inline-block;
+    margin-right: 15px;
+    color: #007236;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #007236;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.social-icon:hover {
+    background: #007236;
+    color: white;
+}
